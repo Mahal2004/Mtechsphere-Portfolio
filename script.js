@@ -1,0 +1,1 @@
+const b=document.querySelector('.menu'),l=document.querySelector('.links');if(b&&l){b.addEventListener('click',()=>l.classList.toggle('open'));l.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>l.classList.remove('open')))}
